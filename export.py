@@ -55,5 +55,5 @@ def export_playlist(owner, kinds, message, bot):
     else:
         bot.send_message(
             message.chat.id,
-            "Это бесплатный проект, который делает и поддерживает один человек. Если оказался полезным — буду рад поддержке 💜 https://aleqsanbr.dev"
+            "Проект был создан  t.me/fxckingoups"
         )
